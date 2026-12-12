@@ -1,0 +1,20 @@
+{
+  "host": "127.0.0.1",
+  "port": 18883,
+  "air_capacity_j_per_k": 40000.0,
+  "product_capacity_j_per_k": 1800.0,
+  "product_heat_transfer_w_per_k": 12.0,
+  "wall_transfer_w_per_k": 20.0,
+  "cooling_capacity_w": 1200.0,
+  "cop": 2.0,
+  "fan_w": 30.0,
+  "initial_air_c": 16.0,
+  "inlet_product_c": 32.0,
+  "ambient_c": 26.0,
+  "residence_s": 300,
+  "arrival_interval_s": 60,
+  "sensor_noise_sd_c": 0.15,
+  "exit_noise_sd_c": 0.20,
+  "fixed_cooling": 0.4,
+  "seed": 42
+}
